@@ -1,8 +1,6 @@
 Welcome to the CS-project1 wiki!
 
-## [Christian's Roadmap Metrics](TBD) (link)
-
-## Outline of Christian's Roadmap
+## Outline of Roadmap
 
 ### 1.0 Roadmap 
 * Project Outcome
